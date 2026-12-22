@@ -48,6 +48,7 @@ Useful for formatting, validating, converting, inspecting, and testing structure
 - JSON Minifier
 - JSON Viewer
 - JSON Compare
+- [Piko JSON Lines Viewer](https://piko.tools/dev/json-lines-viewer) previews NDJSON as a table in the browser and flags malformed records by line number.
 - JSON to CSV
 - JSON to TypeScript
 - YAML to JSON
