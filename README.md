@@ -75,6 +75,7 @@ Useful for routine document workflows.
 - PDF Page Reorder
 - PDF Watermark
 - PDF Metadata Viewer
+- [PDFCraft](https://freewebapp.pages.dev/pdfcraft) - Merge, split, compress, convert and edit PDFs in your browser; its page states no upload and no sign-up.
 
 ToolsFam PDF tools:
 https://www.toolsfam.com/tools
