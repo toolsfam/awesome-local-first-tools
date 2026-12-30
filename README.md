@@ -131,6 +131,10 @@ Useful for safer everyday checks.
 ToolsFam security and privacy tools:
 https://www.toolsfam.com/tools
 
+## Data and catalog tools
+
+- [MicroFix](https://ryder777777.github.io/microfix/) — GTIN/UPC/EAN check-digit validation, duplicate SKU detection and SRT/WebVTT timing checks, all client-side. Paste a supplier feed and it returns the exact rows that fail; nothing is uploaded, and it works with the network disconnected.
+
 ## Workflow idea
 
 A safer browser workflow usually looks like this:
